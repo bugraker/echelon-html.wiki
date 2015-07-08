@@ -13,7 +13,7 @@ The purpose of this tool is to display an specified image within a MIL-STD-2525C
 
 Below are some samples:
 
-![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/default.png)
+![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/sfgp_2525c.png)
 
 
 ![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/assumed_freindly.png)
