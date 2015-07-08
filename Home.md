@@ -14,7 +14,7 @@ The purpose of this tool is to display an specified image within a MIL-STD-2525C
 Below are some samples:
 
 "http://n.n.n.n/echelon-html?sidc=sfgp-------c---&set=b"
-![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/sfgp_2525b.png")
+![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/sfgp_2525b.png)
 
 "http://n.n.n.n/echelon-html?sidc=sfgp-------aus-"
 ![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/friendly_2525c.png)
