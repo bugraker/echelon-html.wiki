@@ -1,5 +1,13 @@
+## Updates:
+1. added Feint-Dummy indicator
+2. added Installation indicator
+3. added Task Force indicator
+4. added portrait image support
+5. added code for handling/suppressing mobility and towed array symbol modifiers
 
-## More Additions & Examples
+
+
+## Examples
 
 "Installation Indicator: http://n.n.n.n/echelon-html?sidc=sfgp--------ca-&ech=h-"
 
