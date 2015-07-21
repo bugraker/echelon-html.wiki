@@ -17,7 +17,7 @@
 
 "Feint - Dummy Indicator:  http://n.n.n.n/echelon-html?sidc=sngp------ecnp-&note=Nepal"
 
-![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/fd-tf.png)
+![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/FD-TF.png)
 
 
 ***
