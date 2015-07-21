@@ -33,6 +33,6 @@ Below are some samples:
 
 ***
 
-"http://n.n.n.n/echelon-html?sidc=sggp-----------&ech=SUS POV&notex=Suspicious vehicle spotted in local shopping mall.No other information is available."
+"http://n.n.n.n/echelon-html?sidc=sggp-----------&ech=SUS POV&notex=Suspicious vehicle spotted in local shopping mall.No oher information is available."
 ![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/exercise_van_2525b.png)
 
