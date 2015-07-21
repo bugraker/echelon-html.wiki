@@ -36,6 +36,13 @@
 
 ***
 
-"MIL-STD-2525B:  http://n.n.n.n/echelon-html?sidc=shgp--------kp-&2525b&ech=N%20KOREA&notex=<center>MUSUDAN%20LAUNCH%20SITE</center>"
+"Ex:  http://n.n.n.n/echelon-html?sidc=shgp--------kp-&2525b&ech=N%20KOREA&notex=<center>MUSUDAN%20LAUNCH%20SITE</center>"
 
 ![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/suspect_2525b.png)
+
+***
+
+"MIL-STD-2525B:  http://n.n.n.n/echelon-html?ech=d&notex=What,%20me%20worry?"
+
+![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/wmw.png)
+
