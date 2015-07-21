@@ -18,21 +18,21 @@ Below are some samples:
 
 ***
 
-"http://n.n.n.n/echelon-html?sidc=sfgp-------aus-"
+"http://n.n.n.n/echelon-html?sidc=sfgp-------aus-&size=300"
 ![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/friendly_2525c.png)
 
 ***
 
-"http://n.n.n.n/echelon-html?sidc=sagp-------fpa-"
+"http://n.n.n.n/echelon-html?sidc=sagp-------fpa-&size=300"
 ![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/assumed_friend_2525c.png)
 
 ***
 
-"http://n.n.n.n/echelon-html?sidc=ssgp--------kp-&ech=N%f20KOREA&note=MUSUDAN LAUNCH SITE"
+"http://n.n.n.n/echelon-html?sidc=ssgp--------kp-&size=300&ech=N%f20KOREA&note=MUSUDAN LAUNCH SITE"
 ![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/suspect_2525c.png)
 
 ***
 
-"http://n.n.n.n/echelon-html?sidc=sggp-----------&ech=SUS POV&notex=Suspicious vehicle spotted in local shopping mall.No oher information is available."
+"http://n.n.n.n/echelon-html?sidc=sggp-----------&size=300&ech=SUS POV&notex=Suspicious vehicle spotted in local shopping mall.No oher information is available."
 ![](https://raw.githubusercontent.com/bugraker/echelon-html/master/resources/assets/misc/samples/exercise_van_2525b.png)
 
